@@ -1,0 +1,11 @@
+pandas
+numpy
+geopandas
+osmnx
+requests
+matplotlib
+scikit-learn
+pyproj
+shapely
+tqdm
+cityiq
